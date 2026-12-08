@@ -1,4 +1,3 @@
- 
 <!-- Explain: Homepage shell with hero and feature sections, including about us section at the bottom. -->
 
 <!DOCTYPE html>
@@ -60,7 +59,9 @@
 <link rel="stylesheet" href="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/css/theme.css?t=css_y254_67820277&w=12692592">
 <link rel="stylesheet" href="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/css/main.css?t=css_y254_67820277&w=12692592">
 <link rel="stylesheet" href="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/css/components.css?t=css_y254_67820277&w=12692592">
-<link rel="stylesheet" href="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/css/layout.css?t=css_y254_67820277&w=12692592"></head>
+<link rel="stylesheet" href="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/css/layout.css?t=css_y254_67820277&w=12692592">
+<style id="dynamicStudioOverrides"></style>
+</head>
 <body class="min-h-screen text-[var(--text-color)]" style="font-family: var(--font-body);">
     <div class="brand-backdrop" aria-hidden="true"></div>
     <!-- Explain: Site header with promo bar, navigation, language/theme toggles, and mobile menu. -->
@@ -71,7 +72,7 @@
             <span data-lang-block="ar">مش لاقي العربية اللي بتدور عليها؟ إحنا نوفّرلك أي عربية تطلبها ونوصّلها لك.</span>
             <span data-lang-block="en" hidden>Can't find the car you want? We'll provide any car you ask for and deliver it to you.</span>
         </p>
-        <a href="tel:+201119866616" class="promo-bar-cta">
+        <a href="tel:+201119866616" class="promo-bar-cta" data-phone-link="secondary">
             <i class="fa-solid fa-phone" aria-hidden="true"></i>
             <span data-lang-block="ar">اطلبها الآن</span>
             <span data-lang-block="en" hidden>Request it now</span>
@@ -83,11 +84,11 @@
         <a href="" class="brand-mark" data-aria-ar="الفراعنة ليموزين، الصفحة الرئيسية" data-aria-en="ELFRA3NA Limousine, home page">
             <img  alt="شعار شركة الفراعنة لليموزين: أبو الهول مدمجًا مع سيارة ليموزين" data-alt-ar="شعار شركة الفراعنة لليموزين: أبو الهول مدمجًا مع سيارة ليموزين" data-alt-en="ELFRA3NA Limousine logo: a pharaoh sphinx fused with a limousine" class="brand-logo" width="48" height="48" sizes="48px" src="https://files.cdn-files-a.com/uploads/12692592/800_6b03812f74bdd.png?ratio=1:1&format=avif" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b03812f74bdd.png?ratio=1:1&format=avif 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b03812f74bdd.png?ratio=1:1&format=avif 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b03812f74bdd.png?ratio=1:1&format=avif 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b03812f74bdd.png?ratio=1:1&format=avif 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b03812f74bdd.png?ratio=1:1&format=avif 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b03812f74bdd.png?ratio=1:1&format=avif 2000w" data-sizes-auto="1">
             <span class="block leading-none" data-lang-block="ar">
-                <span class="brand-name">الفراعنة</span>
+                <span class="brand-name" data-studio-text="brand_ar">الفراعنة</span>
                 <span class="brand-sub">اصول الليموزين</span>
             </span>
             <span class="block leading-none" data-lang-block="en" hidden>
-                <span class="brand-name">ELFRA3NA</span>
+                <span class="brand-name" data-studio-text="brand_en">ELFRA3NA</span>
                 <span class="brand-sub">Limousine</span>
             </span>
         </a>
@@ -114,7 +115,7 @@
         <div class="flex items-center gap-2">
             <span class="hidden sm:block">
                 <a href="#booking" class="btn btn-fire">
-                    <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز الآن</span><span data-lang-block="en" hidden>Book Now</span>
+                    <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar" data-studio-text="cta_button_ar">احجز الآن</span><span data-lang-block="en" data-studio-text="cta_button_en" hidden>Book Now</span>
                 </a>
             </span>
             <button type="button" class="icon-btn" data-theme-toggle aria-label="تبديل الوضع النهاري">
@@ -257,10 +258,10 @@
             <span class="chip chip-glass"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span data-lang-block="ar">جميع المحافظات</span><span data-lang-block="en" hidden>All Governorates</span></span>
         </div>
         <h1 id="heroTitle" class="hero-title mt-6 max-w-4xl text-4xl leading-tight sm:text-6xl lg:text-7xl">
-            <span class="block" data-lang-block="ar">رحلتك الفاخرة <span class="mt-2 block text-[var(--secondary-color)]">تبدأ من هنا.</span></span>
-            <span class="block" data-lang-block="en" hidden>Your luxury ride <span class="mt-2 block text-[var(--secondary-color)]">starts right here.</span></span>
+            <span class="block" data-lang-block="ar" data-studio-text="hero_title_ar">رحلتك الفاخرة <span class="mt-2 block text-[var(--secondary-color)]">تبدأ من هنا.</span></span>
+            <span class="block" data-lang-block="en" data-studio-text="hero_title_en" hidden>Your luxury ride <span class="mt-2 block text-[var(--secondary-color)]">starts right here.</span></span>
         </h1>
-        <p class="mt-6 max-w-xl text-lg text-(--on-dark)/85 sm:text-xl"><span data-lang-block="ar">سيارات حديثة موديلات 2026 و2027 مع سائقين محترفين ، لتنقلك من أي مكان إلى أي مكان داخل القاهرة مع خدمة على مدار الساعة.</span><span data-lang-block="en" hidden>Modern 2026 and 2027 cars with professional chauffeurs, ready to take you anywhere in Cairo with round-the-clock service.</span></p>
+        <p class="mt-6 max-w-xl text-lg text-(--on-dark)/85 sm:text-xl"><span data-lang-block="ar" data-studio-text="hero_subtitle_ar">سيارات حديثة موديلات 2026 و2027 مع سائقين محترفين ، لتنقلك من أي مكان إلى أي مكان داخل القاهرة مع خدمة على مدار الساعة.</span><span data-lang-block="en" data-studio-text="hero_subtitle_en" hidden>Modern 2026 and 2027 cars with professional chauffeurs, ready to take you anywhere in Cairo with round-the-clock service.</span></p>
         <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a href="#booking" class="btn btn-fire btn-lg"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز رحلتك الآن</span><span data-lang-block="en" hidden>Book Your Ride</span></a>
             <a href="#fleet" class="btn btn-glass btn-lg"><span data-lang-block="ar">تصفّح الأسطول</span><span data-lang-block="en" hidden>Browse the Fleet</span></a>
@@ -461,8 +462,8 @@
                     <div>
                         <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Cherry tiggo 8 pro 2025 - شيري تيجو  برو 8</span><span data-lang-block="en" hidden>Cherry tiggo 8 pro </span></h3>
                         <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Cherry tiggo 8 pro 2025 - شيري تيجو  برو 8" data-aria-en="Call us for the Cherry tiggo 8 pro  price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Cherry tiggo 8 pro 2025 - شيري تيجو  برو 8" data-aria-en="Ask on WhatsApp about the Cherry tiggo 8 pro  price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                            <a href="tel:+201118966616" class="icon-btn" data-phone-link="primary" data-aria-ar="اتصل بنا لمعرفة سعر Cherry tiggo 8 pro 2025 - شيري تيجو  برو 8" data-aria-en="Call us for the Cherry tiggo 8 pro  price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-wa-link data-aria-ar="اسأل على واتساب عن سعر Cherry tiggo 8 pro 2025 - شيري تيجو  برو 8" data-aria-en="Ask on WhatsApp about the Cherry tiggo 8 pro  price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
                             <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
                         </div>
                     </div>
@@ -481,262 +482,10 @@
                     </div>
                 </div>
             </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="MG ZS 2026 ام جي موديل 2026 للإيجار" data-alt-ar="MG ZS 2026 ام جي موديل 2026 للإيجار" data-alt-en="Nissan Sunny model 2026 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c669034c6.jpg?ratio=7:9" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c669034c6.jpg?ratio=7:9 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c669034c6.jpg?ratio=7:9 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c669034c6.jpg?ratio=7:9 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c669034c6.jpg?ratio=7:9 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c669034c6.jpg?ratio=7:9 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c669034c6.jpg?ratio=7:9 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">فان VIP</span><span data-lang-block="en" hidden>VIP Van</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">MG ZS 2026 ام جي</span><span data-lang-block="en" hidden>Nissan Sunny</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر MG ZS 2026 ام جي" data-aria-en="Call us for the Nissan Sunny price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر MG ZS 2026 ام جي" data-aria-en="Ask on WhatsApp about the Nissan Sunny price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">3 حقائب</span><span data-lang-block="en" hidden>3 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مساحة داخلية مريحة</span><span data-lang-block="en" hidden>Comfortable cabin space</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">شنطة أمتعة واسعة</span><span data-lang-block="en" hidden>Spacious boot</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">استهلاك بنزين اقتصادي</span><span data-lang-block="en" hidden>Economical fuel consumption</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مناسبة للسفر</span><span data-lang-block="en" hidden>Great for short trips</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="MG ZS 2026 ام جي" data-car-name-en="Nissan Sunny">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Toyota Corrolla-تويوتا كورولا موديل 2025 للإيجار" data-alt-ar="Toyota Corrolla-تويوتا كورولا موديل 2025 للإيجار" data-alt-en="Toyota Corrolla model 2025 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c67d5dbd4.jpg?ratio=9:16" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c67d5dbd4.jpg?ratio=9:16 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c67d5dbd4.jpg?ratio=9:16 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c67d5dbd4.jpg?ratio=9:16 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c67d5dbd4.jpg?ratio=9:16 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c67d5dbd4.jpg?ratio=9:16 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c67d5dbd4.jpg?ratio=9:16 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">سيدان</span><span data-lang-block="en" hidden>Sedan</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Toyota Corrolla-تويوتا كورولا</span><span data-lang-block="en" hidden>Toyota Corrolla</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Toyota Corrolla-تويوتا كورولا" data-aria-en="Call us for the Toyota Corrolla price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Toyota Corrolla-تويوتا كورولا" data-aria-en="Ask on WhatsApp about the Toyota Corrolla price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2025</span><span data-lang-block="en" hidden>Model 2025</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">4 مقاعد</span><span data-lang-block="en" hidden>4 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">3 حقائب</span><span data-lang-block="en" hidden>3 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سيارة عملية</span><span data-lang-block="en" hidden>Practical family car</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تكييف قوي</span><span data-lang-block="en" hidden>Powerful A/C</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">قيادة سهلة ومريحة</span><span data-lang-block="en" hidden>Smooth and easy driving</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مناسبة للاستخدام اليومي</span><span data-lang-block="en" hidden>Ideal for everyday use</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Toyota Corrolla-تويوتا كورولا" data-car-name-en="Toyota Corrolla">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mg 5 2025 -ام جي موديل 2025 للإيجار" data-alt-ar="Mg 5 2025 -ام جي موديل 2025 للإيجار" data-alt-en="MG model 2025 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c691ec198.jpg?ratio=14:15" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c691ec198.jpg?ratio=14:15 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c691ec198.jpg?ratio=14:15 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c691ec198.jpg?ratio=14:15 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c691ec198.jpg?ratio=14:15 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c691ec198.jpg?ratio=14:15 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c691ec198.jpg?ratio=14:15 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">سيدان</span><span data-lang-block="en" hidden>Sedan</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mg 5 2025 -ام جي</span><span data-lang-block="en" hidden>MG</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Mg 5 2025 -ام جي" data-aria-en="Call us for the MG price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Mg 5 2025 -ام جي" data-aria-en="Ask on WhatsApp about the MG price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2025</span><span data-lang-block="en" hidden>Model 2025</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">أكثر السيارات طلبًا للإيجار</span><span data-lang-block="en" hidden>Our most requested rental</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">اعتمادية وتحمل عالي</span><span data-lang-block="en" hidden>High reliability and durability</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد مريحة للرحلات الطويلة</span><span data-lang-block="en" hidden>Comfortable seats for long trips</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تكييف&amp;nbsp;</span><span data-lang-block="en" hidden>A/C and Bluetooth</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mg 5 2025 -ام جي" data-car-name-en="MG">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mercedes G-Class 2025- مرسيدس جي كلاس موديل 2026 للإيجار" data-alt-ar="Mercedes G-Class 2025- مرسيدس جي كلاس موديل 2026 للإيجار" data-alt-en="Mercedes G-Class 2025 model 2026 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12db2330b4d.jpg?ratio=1:1" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12db2330b4d.jpg?ratio=1:1 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12db2330b4d.jpg?ratio=1:1 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12db2330b4d.jpg?ratio=1:1 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12db2330b4d.jpg?ratio=1:1 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12db2330b4d.jpg?ratio=1:1 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12db2330b4d.jpg?ratio=1:1 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">سيدان</span><span data-lang-block="en" hidden>Sedan</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mercedes G-Class 2025- مرسيدس جي كلاس</span><span data-lang-block="en" hidden>Mercedes G-Class 2025</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Mercedes G-Class 2025- مرسيدس جي كلاس" data-aria-en="Call us for the Mercedes G-Class 2025 price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Mercedes G-Class 2025- مرسيدس جي كلاس" data-aria-en="Ask on WhatsApp about the Mercedes G-Class 2025 price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تصميم حديث ومميز</span><span data-lang-block="en" hidden>Modern distinctive design</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">محرك قوي واقتصادي</span><span data-lang-block="en" hidden>Powerful yet economical engine</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مساحة أمتعة كبيرة</span><span data-lang-block="en" hidden>Large boot space</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">كاميرا خلفية وحساسات</span><span data-lang-block="en" hidden>Rear camera and sensors</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mercedes G-Class 2025- مرسيدس جي كلاس" data-car-name-en="Mercedes G-Class 2025">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Toyota Land Cruiser 2025 - تويوتا لاند كروزر  موديل 2026 للإيجار" data-alt-ar="Toyota Land Cruiser 2025 - تويوتا لاند كروزر  موديل 2026 للإيجار" data-alt-en="Toyota Land Cruiser 2025 model 2026 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c6d9b16ea.jpg?ratio=3:4" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c6d9b16ea.jpg?ratio=3:4 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c6d9b16ea.jpg?ratio=3:4 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c6d9b16ea.jpg?ratio=3:4 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c6d9b16ea.jpg?ratio=3:4 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c6d9b16ea.jpg?ratio=3:4 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c6d9b16ea.jpg?ratio=3:4 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">SUV</span><span data-lang-block="en" hidden>SUV</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Toyota Land Cruiser 2025 - تويوتا لاند كروزر </span><span data-lang-block="en" hidden>Toyota Land Cruiser 2025</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Toyota Land Cruiser 2025 - تويوتا لاند كروزر " data-aria-en="Call us for the Toyota Land Cruiser 2025 price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Toyota Land Cruiser 2025 - تويوتا لاند كروزر " data-aria-en="Ask on WhatsApp about the Toyota Land Cruiser 2025 price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سيارة SUV مرتفعة ومريحة</span><span data-lang-block="en" hidden>Comfortable high-riding SUV</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مثالية للسفر بين المحافظات</span><span data-lang-block="en" hidden>Perfect for intercity travel</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مساحة أمتعة واسعة</span><span data-lang-block="en" hidden>Spacious luggage area</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">قيادة آمنة على الطرق الطويلة</span><span data-lang-block="en" hidden>Safe on long highway drives</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Toyota Land Cruiser 2025 - تويوتا لاند كروزر " data-car-name-en="Toyota Land Cruiser 2025">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="JETOUR X70 PLUS-جيتور اكس70 بلص موديل 2026 للإيجار" data-alt-ar="JETOUR X70 PLUS-جيتور اكس70 بلص موديل 2026 للإيجار" data-alt-en="JETOUR X70 PLUS model 2026 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c7133cd87.jpg?ratio=7:9" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c7133cd87.jpg?ratio=7:9 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c7133cd87.jpg?ratio=7:9 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c7133cd87.jpg?ratio=7:9 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c7133cd87.jpg?ratio=7:9 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c7133cd87.jpg?ratio=7:9 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c7133cd87.jpg?ratio=7:9 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">SUV</span><span data-lang-block="en" hidden>SUV</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">JETOUR X70 PLUS-جيتور اكس70 بلص</span><span data-lang-block="en" hidden>JETOUR X70 PLUS</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر JETOUR X70 PLUS-جيتور اكس70 بلص" data-aria-en="Call us for the JETOUR X70 PLUS price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر JETOUR X70 PLUS-جيتور اكس70 بلص" data-aria-en="Ask on WhatsApp about the JETOUR X70 PLUS price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">7 مقاعد</span><span data-lang-block="en" hidden>7 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">5 حقائب</span><span data-lang-block="en" hidden>5 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تصميم رياضي جذاب</span><span data-lang-block="en" hidden>Sporty attractive design</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مساحة داخلية واسعة</span><span data-lang-block="en" hidden>Spacious interior</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">كاميرا خلفية وشاشة</span><span data-lang-block="en" hidden>Rear camera and screen</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مناسبة للعائلات</span><span data-lang-block="en" hidden>Great for families</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="JETOUR X70 PLUS-جيتور اكس70 بلص" data-car-name-en="JETOUR X70 PLUS">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mitsubishi expander 2025 - متسوبيشي اكسباندر موديل 2026 للإيجار" data-alt-ar="Mitsubishi expander 2025 - متسوبيشي اكسباندر موديل 2026 للإيجار" data-alt-en="Mitsubishi expander 2025 model 2026 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c733163b9.jpg?ratio=16:9" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c733163b9.jpg?ratio=16:9 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c733163b9.jpg?ratio=16:9 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c733163b9.jpg?ratio=16:9 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c733163b9.jpg?ratio=16:9 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c733163b9.jpg?ratio=16:9 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c733163b9.jpg?ratio=16:9 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">SUV</span><span data-lang-block="en" hidden>SUV</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mitsubishi expander 2025 - متسوبيشي اكسباندر</span><span data-lang-block="en" hidden>Mitsubishi expander 2025</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Mitsubishi expander 2025 - متسوبيشي اكسباندر" data-aria-en="Call us for the Mitsubishi expander 2025 price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Mitsubishi expander 2025 - متسوبيشي اكسباندر" data-aria-en="Ask on WhatsApp about the Mitsubishi expander 2025 price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">7 مقاعد</span><span data-lang-block="en" hidden>7 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سيارة SUV أنيقة</span><span data-lang-block="en" hidden>Elegant compact SUV</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">محرك تيربو اقتصادي</span><span data-lang-block="en" hidden>Economical turbo engine</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد جلد مريحة</span><span data-lang-block="en" hidden>Comfortable leather seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مثالية للرحلات العائلية</span><span data-lang-block="en" hidden>Ideal for family trips</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mitsubishi expander 2025 - متسوبيشي اكسباندر" data-car-name-en="Mitsubishi expander 2025">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="JETOUR X70 PLUS-جيتور اكس70 بلص موديل 2026 للإيجار" data-alt-ar="JETOUR X70 PLUS-جيتور اكس70 بلص موديل 2026 للإيجار" data-alt-en="JETOUR X70 PLUS model 2026 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12db63e213e.jpg?ratio=3:4" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12db63e213e.jpg?ratio=3:4 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12db63e213e.jpg?ratio=3:4 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12db63e213e.jpg?ratio=3:4 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12db63e213e.jpg?ratio=3:4 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12db63e213e.jpg?ratio=3:4 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12db63e213e.jpg?ratio=3:4 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">فان عائلي</span><span data-lang-block="en" hidden>Family Van</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">JETOUR X70 PLUS-جيتور اكس70 بلص</span><span data-lang-block="en" hidden>JETOUR X70 PLUS</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر JETOUR X70 PLUS-جيتور اكس70 بلص" data-aria-en="Call us for the JETOUR X70 PLUS price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر JETOUR X70 PLUS-جيتور اكس70 بلص" data-aria-en="Ask on WhatsApp about the JETOUR X70 PLUS price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">7 مقاعد</span><span data-lang-block="en" hidden>7 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">5 حقائب</span><span data-lang-block="en" hidden>5 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تتسع لعدد كبير من الركاب</span><span data-lang-block="en" hidden>Seats a large number of passengers</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مساحة أمتعة ضخمة</span><span data-lang-block="en" hidden>Huge luggage space</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تكييف قوي لكل الصفوف</span><span data-lang-block="en" hidden>Strong A/C for every row</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مثالية للرحلات والمطارات</span><span data-lang-block="en" hidden>Ideal for trips and airports</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="JETOUR X70 PLUS-جيتور اكس70 بلص" data-car-name-en="JETOUR X70 PLUS">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Skoda Octavia 2025 - سكودا اوكتافيا موديل 2025 للإيجار" data-alt-ar="Skoda Octavia 2025 - سكودا اوكتافيا موديل 2025 للإيجار" data-alt-en="Skoda Octavia 2025 model 2025 for rent" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c7845fd62.jpg?ratio=3:2" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c7845fd62.jpg?ratio=3:2 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c7845fd62.jpg?ratio=3:2 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c7845fd62.jpg?ratio=3:2 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c7845fd62.jpg?ratio=3:2 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c7845fd62.jpg?ratio=3:2 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c7845fd62.jpg?ratio=3:2 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><span data-lang-block="ar">سيدان</span><span data-lang-block="en" hidden>Sedan</span></span>                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Skoda Octavia 2025 - سكودا اوكتافيا</span><span data-lang-block="en" hidden>Skoda Octavia 2025</span></h3>
-                        <div class="mt-3 flex items-center gap-2">
-                            <a href="tel:+201118966616" class="icon-btn" data-aria-ar="اتصل بنا لمعرفة سعر Skoda Octavia 2025 - سكودا اوكتافيا" data-aria-en="Call us for the Skoda Octavia 2025 price" aria-label="اتصل بنا لمعرفة السعر"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="icon-btn" data-aria-ar="اسأل على واتساب عن سعر Skoda Octavia 2025 - سكودا اوكتافيا" data-aria-en="Ask on WhatsApp about the Skoda Octavia 2025 price" aria-label="اسأل على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-                            <span class="text-sm font-semibold text-[var(--text-muted)]"><span data-lang-block="ar">اتصل أو راسلنا للسعر</span><span data-lang-block="en" hidden>Call or message us for the price</span></span>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2025</span><span data-lang-block="en" hidden>Model 2025</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                        <span class="car-spec"><i class="fa-solid fa-gear" aria-hidden="true"></i> <span data-lang-block="ar">أوتوماتيك</span><span data-lang-block="en" hidden>Automatic</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد VIP متقابلة</span><span data-lang-block="en" hidden>Facing VIP seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مناسبة والرحلات الطويلة</span><span data-lang-block="en" hidden>Great for meetings and long trips</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">أعلى مستوى رفاهية</span><span data-lang-block="en" hidden>Top luxury level</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مع سائق اختياري</span><span data-lang-block="en" hidden>Optional chauffeur</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Skoda Octavia 2025 - سكودا اوكتافيا" data-car-name-en="Skoda Octavia 2025">
-                            <i class="fa-solid fa-key" aria-hidden="true"></i> <span data-lang-block="ar">استأجر هذه السيارة</span><span data-lang-block="en" hidden>Rent This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
                     </div>
                 <div class="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center" data-reveal>
             <a href="#booking" class="btn btn-fire btn-lg"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">اطلب سيارة إيجار</span><span data-lang-block="en" hidden>Request a Rental Car</span></a>
-            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="btn btn-sun btn-lg"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-lang-block="ar">اسأل عن عرض الإيجار الشهري</span><span data-lang-block="en" hidden>Ask about the monthly offer</span></a>
+            <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="btn btn-sun btn-lg" data-wa-link><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-lang-block="ar">اسأل عن عرض الإيجار الشهري</span><span data-lang-block="en" hidden>Ask about the monthly offer</span></a>
         </div>
         <p class="mt-4 text-sm text-[var(--text-muted)]" data-reveal><span data-lang-block="ar">الأسعار لليوم الواحد وتختلف حسب مدة الإيجار والموسم. تواصل معنا لمعرفة السعر النهائي.</span><span data-lang-block="en" hidden>Prices are per day and vary with the rental period and season. Contact us for the final price.</span></p>
     </div>
@@ -769,213 +518,6 @@
                                             </ul>
                     <div class="mt-auto pt-4">
                         <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Jeep wrangler 2025- جيب رانجلر" data-car-name-en="Jeep wrangler 2025">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Ford mustang 2025 - فورد موستانج سيارة زفاف فاخرة" data-alt-ar="Ford mustang 2025 - فورد موستانج سيارة زفاف فاخرة" data-alt-en="Ford mustang 2025 luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12cde3cc712.jpg?ratio=1.02:1" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12cde3cc712.jpg?ratio=1.02:1 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12cde3cc712.jpg?ratio=1.02:1 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12cde3cc712.jpg?ratio=1.02:1 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12cde3cc712.jpg?ratio=1.02:1 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12cde3cc712.jpg?ratio=1.02:1 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12cde3cc712.jpg?ratio=1.02:1 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Ford mustang 2025 - فورد موستانج</span><span data-lang-block="en" hidden>Ford mustang 2025</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2025</span><span data-lang-block="en" hidden>Model 2025</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">4 مقاعد</span><span data-lang-block="en" hidden>4 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">3 حقائب</span><span data-lang-block="en" hidden>3 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">ديكور ورد أبيض او اي لون</span><span data-lang-block="en" hidden>Chauffeur in an elegant suit</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سائق ببدلة أنيقة</span><span data-lang-block="en" hidden>Distinctive interior lighting</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">شاشة للعروسين</span><span data-lang-block="en" hidden>Welcome drinks</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Ford mustang 2025 - فورد موستانج" data-car-name-en="Ford mustang 2025">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Hummer H1 2015 - هامر اتش 1 سيارة زفاف فاخرة" data-alt-ar="Hummer H1 2015 - هامر اتش 1 سيارة زفاف فاخرة" data-alt-en="Hummer H1 2015  luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c8038e076.jpg?ratio=1:1.02" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c8038e076.jpg?ratio=1:1.02 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c8038e076.jpg?ratio=1:1.02 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c8038e076.jpg?ratio=1:1.02 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c8038e076.jpg?ratio=1:1.02 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c8038e076.jpg?ratio=1:1.02 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c8038e076.jpg?ratio=1:1.02 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Hummer H1 2015 - هامر اتش 1</span><span data-lang-block="en" hidden>Hummer H1 2015 </span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">ديكور ورد أبيض او اي لون</span><span data-lang-block="en" hidden>White floral decor</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سائق ببدلة أنيقة</span><span data-lang-block="en" hidden>Chauffeur in an elegant suit</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">شاشة للعروسين</span><span data-lang-block="en" hidden>Screen for the couple</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Hummer H1 2015 - هامر اتش 1" data-car-name-en="Hummer H1 2015 ">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mercedes c-class 2025- ميرسيدس سي كلاس سيارة زفاف فاخرة" data-alt-ar="Mercedes c-class 2025- ميرسيدس سي كلاس سيارة زفاف فاخرة" data-alt-en="Mercedes c-class 2025 luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c813c22dc.jpg?ratio=3:4" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c813c22dc.jpg?ratio=3:4 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c813c22dc.jpg?ratio=3:4 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c813c22dc.jpg?ratio=3:4 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c813c22dc.jpg?ratio=3:4 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c813c22dc.jpg?ratio=3:4 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c813c22dc.jpg?ratio=3:4 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mercedes c-class 2025- ميرسيدس سي كلاس</span><span data-lang-block="en" hidden>Mercedes c-class 2025</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">4 مقاعد</span><span data-lang-block="en" hidden>4 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">2 حقائب</span><span data-lang-block="en" hidden>2 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد جلد فاخرة</span><span data-lang-block="en" hidden>Luxury leather seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سائق ببدلة أنيقة</span><span data-lang-block="en" hidden>Chauffeur in an elegant suit</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">نظام صوتي متطور</span><span data-lang-block="en" hidden>Advanced sound system</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mercedes c-class 2025- ميرسيدس سي كلاس" data-car-name-en="Mercedes c-class 2025">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mercedes E-class 2025- مرسيدس اي. كلاس سيارة زفاف فاخرة" data-alt-ar="Mercedes E-class 2025- مرسيدس اي. كلاس سيارة زفاف فاخرة" data-alt-en="Mercedes E-class 2025 luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12ce06c5d49.jpg?ratio=8:7" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12ce06c5d49.jpg?ratio=8:7 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12ce06c5d49.jpg?ratio=8:7 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12ce06c5d49.jpg?ratio=8:7 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12ce06c5d49.jpg?ratio=8:7 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12ce06c5d49.jpg?ratio=8:7 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12ce06c5d49.jpg?ratio=8:7 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mercedes E-class 2025- مرسيدس اي. كلاس</span><span data-lang-block="en" hidden>Mercedes E-class 2025</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">4 مقاعد</span><span data-lang-block="en" hidden>4 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">3 حقائب</span><span data-lang-block="en" hidden>3 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">إضاءة داخلية مميزة</span><span data-lang-block="en" hidden>Distinctive interior lighting</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">شاشة للعروسين</span><span data-lang-block="en" hidden>Screen for the couple</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مشروبات ترحيبية</span><span data-lang-block="en" hidden>Welcome drinks</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mercedes E-class 2025- مرسيدس اي. كلاس" data-car-name-en="Mercedes E-class 2025">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Changan CS55 Plus -  شانجان سي اس 55 بلاس  سيارة زفاف فاخرة" data-alt-ar="Changan CS55 Plus -  شانجان سي اس 55 بلاس  سيارة زفاف فاخرة" data-alt-en="Changan CS55 Plus luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12ce294e7ca.jpg?ratio=9:13" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12ce294e7ca.jpg?ratio=9:13 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12ce294e7ca.jpg?ratio=9:13 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12ce294e7ca.jpg?ratio=9:13 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12ce294e7ca.jpg?ratio=9:13 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12ce294e7ca.jpg?ratio=9:13 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12ce294e7ca.jpg?ratio=9:13 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Changan CS55 Plus -  شانجان سي اس 55 بلاس </span><span data-lang-block="en" hidden>Changan CS55 Plus</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">7 مقاعد</span><span data-lang-block="en" hidden>7 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">5 حقائب</span><span data-lang-block="en" hidden>5 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">ديكور ورد أبيض</span><span data-lang-block="en" hidden>White floral decor</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد جلد فاخرة</span><span data-lang-block="en" hidden>Luxury leather seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">شاشة للعروسين</span><span data-lang-block="en" hidden>Screen for the couple</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Changan CS55 Plus -  شانجان سي اس 55 بلاس " data-car-name-en="Changan CS55 Plus">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mercedes G-Class 2025- مرسيدس جي كلاس سيارة زفاف فاخرة" data-alt-ar="Mercedes G-Class 2025- مرسيدس جي كلاس سيارة زفاف فاخرة" data-alt-en="Mercedes G-Class 2025 luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c88c4574f.jpg?ratio=1:1" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c88c4574f.jpg?ratio=1:1 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c88c4574f.jpg?ratio=1:1 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c88c4574f.jpg?ratio=1:1 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c88c4574f.jpg?ratio=1:1 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c88c4574f.jpg?ratio=1:1 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c88c4574f.jpg?ratio=1:1 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mercedes G-Class 2025- مرسيدس جي كلاس</span><span data-lang-block="en" hidden>Mercedes G-Class 2025</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تزيين بشريط ورد</span><span data-lang-block="en" hidden>Ribbon and floral styling</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد جلد فاخرة</span><span data-lang-block="en" hidden>Luxury leather seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">تكييف قوي</span><span data-lang-block="en" hidden>Powerful air conditioning</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mercedes G-Class 2025- مرسيدس جي كلاس" data-car-name-en="Mercedes G-Class 2025">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="MG-ZS5 2025 ام جي سيارة زفاف فاخرة" data-alt-ar="MG-ZS5 2025 ام جي سيارة زفاف فاخرة" data-alt-en="MG-ZS5 2025 luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12c8b9a3f3b.jpg?ratio=7:5" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12c8b9a3f3b.jpg?ratio=7:5 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12c8b9a3f3b.jpg?ratio=7:5 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12c8b9a3f3b.jpg?ratio=7:5 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12c8b9a3f3b.jpg?ratio=7:5 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12c8b9a3f3b.jpg?ratio=7:5 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12c8b9a3f3b.jpg?ratio=7:5 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">MG-ZS5 2025 ام جي</span><span data-lang-block="en" hidden>MG-ZS5 2025</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">5 مقاعد</span><span data-lang-block="en" hidden>5 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">4 حقائب</span><span data-lang-block="en" hidden>4 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">ديكور ورد أبيض</span><span data-lang-block="en" hidden>White floral decor</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سقف زجاجي بانورامي</span><span data-lang-block="en" hidden>Panoramic glass roof</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سائق ببدلة أنيقة</span><span data-lang-block="en" hidden>Chauffeur in an elegant suit</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="MG-ZS5 2025 ام جي" data-car-name-en="MG-ZS5 2025">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mercedes-Benz C-Class Cabriolet- مرسيدس سي كلاس كابورليه  سيارة زفاف فاخرة" data-alt-ar="Mercedes-Benz C-Class Cabriolet- مرسيدس سي كلاس كابورليه  سيارة زفاف فاخرة" data-alt-en=" Mercedes-Benz C-Class Cabriolet luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12ce47057a8.jpg?ratio=1:1" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12ce47057a8.jpg?ratio=1:1 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12ce47057a8.jpg?ratio=1:1 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12ce47057a8.jpg?ratio=1:1 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12ce47057a8.jpg?ratio=1:1 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12ce47057a8.jpg?ratio=1:1 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12ce47057a8.jpg?ratio=1:1 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mercedes-Benz C-Class Cabriolet- مرسيدس سي كلاس كابورليه </span><span data-lang-block="en" hidden> Mercedes-Benz C-Class Cabriolet</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">4 مقاعد</span><span data-lang-block="en" hidden>4 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">3 حقائب</span><span data-lang-block="en" hidden>3 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">ديكور ورد أبيض</span><span data-lang-block="en" hidden>White floral decor</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد جلد فاخرة</span><span data-lang-block="en" hidden>Luxury leather seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">إضاءة داخلية مميزة</span><span data-lang-block="en" hidden>Distinctive interior lighting</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mercedes-Benz C-Class Cabriolet- مرسيدس سي كلاس كابورليه " data-car-name-en=" Mercedes-Benz C-Class Cabriolet">
-                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
-                        </button>
-                    </div>
-                </div>
-            </article>
-                        <article class="car-card group flex h-full flex-col" data-reveal>
-                <div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">
-                                        <img  alt="Mercedes-Benz C-Class Cabriolet 2025- مرسيدس كابريوليت&gt; سيارة زفاف فاخرة" data-alt-ar="Mercedes-Benz C-Class Cabriolet 2025- مرسيدس كابريوليت&gt; سيارة زفاف فاخرة" data-alt-en="Mercedes-Benz C-Class Cabriolet 2025 luxury wedding car" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" src="https://files.cdn-files-a.com/uploads/12692592/100_6b12cfee53465.jpg?ratio=8:7" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b12cfee53465.jpg?ratio=8:7 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b12cfee53465.jpg?ratio=8:7 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b12cfee53465.jpg?ratio=8:7 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b12cfee53465.jpg?ratio=8:7 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b12cfee53465.jpg?ratio=8:7 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b12cfee53465.jpg?ratio=8:7 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                                        <span class="tag-pill absolute start-4 top-4"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> <span data-lang-block="ar">زفاف</span><span data-lang-block="en" hidden>Wedding</span></span>
-                    <span class="avail-pill absolute end-4 top-4"><span data-lang-block="ar">متاحة</span><span data-lang-block="en" hidden>Available</span></span>                </div>
-                <div class="flex flex-1 flex-col gap-3 p-5">
-                    <div>
-                        <h3 class="text-2xl font-extrabold"><span data-lang-block="ar">Mercedes-Benz C-Class Cabriolet 2025- مرسيدس كابريوليت&gt;</span><span data-lang-block="en" hidden>Mercedes-Benz C-Class Cabriolet 2025</span></h3>
-                                            </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="car-spec"><i class="fa-solid fa-calendar" aria-hidden="true"></i> <span data-lang-block="ar">موديل 2026</span><span data-lang-block="en" hidden>Model 2026</span></span>                        <span class="car-spec"><i class="fa-solid fa-user-group" aria-hidden="true"></i> <span data-lang-block="ar">4 مقاعد</span><span data-lang-block="en" hidden>4 seats</span></span>                        <span class="car-spec"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> <span data-lang-block="ar">3 حقائب</span><span data-lang-block="en" hidden>3 bags</span></span>                    </div>
-                                                            <ul class="spec-list grid gap-1.5 text-sm">
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">مقاعد جلد فاخرة</span><span data-lang-block="en" hidden>Luxury leather seats</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">سائق ببدلة أنيقة</span><span data-lang-block="en" hidden>Chauffeur in an elegant suit</span></span></li>
-                                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span><span data-lang-block="ar">نظام صوتي متطور</span><span data-lang-block="en" hidden>Advanced sound system</span></span></li>
-                                            </ul>
-                    <div class="mt-auto pt-4">
-                        <button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-car-name="Mercedes-Benz C-Class Cabriolet 2025- مرسيدس كابريوليت&gt;" data-car-name-en="Mercedes-Benz C-Class Cabriolet 2025">
                             <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز هذه السيارة</span><span data-lang-block="en" hidden>Book This Car</span>
                         </button>
                     </div>
@@ -1121,7 +663,7 @@
                             <span class="pay-label"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> <span data-lang-block="ar">إنستا باي</span><span data-lang-block="en" hidden>InstaPay</span></span>
                         </label>
                     </div>
-                    <p class="pay-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-lang-block="ar">عند اختيار إنستا باي نوفّر لك بيانات التحويل على رقم 01118966616 لتأكيد الحجز.</span><span data-lang-block="en" hidden>If you choose InstaPay, we send you the transfer details on 01118966616 to confirm the booking.</span></p>
+                    <p class="pay-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-lang-block="ar">عند اختيار إنستا باي نوفّر لك بيانات التحويل على رقم <span data-phone-display="primary">01118966616</span> لتأكيد الحجز.</span><span data-lang-block="en" hidden>If you choose InstaPay, we send you the transfer details on <span data-phone-display="primary">01118966616</span> to confirm the booking.</span></p>
                 </fieldset>
                 <button type="submit" class="btn btn-fire btn-lg mt-3 w-full cursor-pointer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-lang-block="ar">إرسال الطلب عبر واتساب</span><span data-lang-block="en" hidden>Send Order via WhatsApp</span></button>
                 <p id="bookingStatus" class="min-h-[1.5rem] text-sm font-medium" role="status" aria-live="polite"></p>
@@ -1136,9 +678,9 @@
                                     </ul>
                 <div class="mt-auto grid gap-3 border-t-2 border-dashed border-[var(--border-color)] pt-5">
                     <p class="font-bold"><span data-lang-block="ar">تحتاج مساعدة سريعة؟</span><span data-lang-block="en" hidden>Need quick help?</span></p>
-                    <a href="tel:+201118966616" class="btn btn-fire w-full"><i class="fa-solid fa-phone" aria-hidden="true"></i> <span data-lang-block="ar">اتصل الآن 01118966616</span><span data-lang-block="en" hidden>Call now 01118966616</span></a>
-                    <a href="tel:+201501466616" class="btn btn-sun w-full"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> <span data-lang-block="ar">اتصل بالرقم الثاني 01501466616</span><span data-lang-block="en" hidden>Call the second number 01501466616</span></a>
-                    <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="btn btn-sun w-full"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-lang-block="ar">راسلنا على واتساب</span><span data-lang-block="en" hidden>Message us on WhatsApp</span></a>
+                    <a href="tel:+201118966616" class="btn btn-fire w-full" data-phone-link="primary"><i class="fa-solid fa-phone" aria-hidden="true"></i> <span data-lang-block="ar">اتصل الآن <span data-phone-display="primary">01118966616</span></span><span data-lang-block="en" hidden>Call now <span data-phone-display="primary">01118966616</span></span></a>
+                    <a href="tel:+201501466616" class="btn btn-sun w-full" data-phone-link="secondary"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> <span data-lang-block="ar">اتصل بالرقم الثاني <span data-phone-display="secondary">01501466616</span></span><span data-lang-block="en" hidden>Call the second number <span data-phone-display="secondary">01501466616</span></span></a>
+                    <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="btn btn-sun w-full" data-wa-link><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-lang-block="ar">راسلنا على واتساب</span><span data-lang-block="en" hidden>Message us on WhatsApp</span></a>
                 </div>
             </aside>
         </div>
@@ -1200,7 +742,7 @@
                             <span class="pay-label"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> <span data-lang-block="ar">إنستا باي</span><span data-lang-block="en" hidden>InstaPay</span></span>
                         </label>
                     </div>
-                    <p class="pay-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-lang-block="ar">عند اختيار إنستا باي نوفّر لك بيانات التحويل على رقم 01118966616 لتأكيد الحجز.</span><span data-lang-block="en" hidden>If you choose InstaPay, we send you the transfer details on 01118966616 to confirm the booking.</span></p>
+                    <p class="pay-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-lang-block="ar">عند اختيار إنستا باي نوفّر لك بيانات التحويل على رقم <span data-phone-display="primary">01118966616</span> لتأكيد الحجز.</span><span data-lang-block="en" hidden>If you choose InstaPay, we send you the transfer details on <span data-phone-display="primary">01118966616</span> to confirm the booking.</span></p>
                 </fieldset>
                 <button type="submit" class="btn btn-fire btn-lg mt-3 w-full cursor-pointer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-lang-block="ar">تأكيد الطلب عبر واتساب</span><span data-lang-block="en" hidden>Confirm Order via WhatsApp</span></button>
                 <p id="waBookingStatus" class="min-h-[1.5rem] text-sm font-medium" role="status" aria-live="polite"></p>
@@ -1222,9 +764,9 @@
                     <span>
                         <span class="block text-sm font-semibold text-[var(--text-muted)]" data-lang-block="ar">الهاتف الأساسي</span>
                         <span class="block text-sm font-semibold text-[var(--text-muted)]" data-lang-block="en" hidden>Primary phone</span>
-                                                <a href="tel:+201118966616" class="block font-bold transition-colors hover:text-[var(--primary-color)]">
-                            <span dir="ltr" data-lang-block="ar">01118966616</span>
-                            <span dir="ltr" data-lang-block="en" hidden>01118966616</span>
+                                                <a href="tel:+201118966616" data-phone-link="primary" class="block font-bold transition-colors hover:text-[var(--primary-color)]">
+                            <span dir="ltr" data-phone-display="primary" data-lang-block="ar">01118966616</span>
+                            <span dir="ltr" data-phone-display="primary" data-lang-block="en" hidden>01118966616</span>
                         </a>
                                             </span>
                 </li>
@@ -1233,9 +775,9 @@
                     <span>
                         <span class="block text-sm font-semibold text-[var(--text-muted)]" data-lang-block="ar">هاتف إضافي</span>
                         <span class="block text-sm font-semibold text-[var(--text-muted)]" data-lang-block="en" hidden>Additional phone</span>
-                                                <a href="tel:+201501466616" class="block font-bold transition-colors hover:text-[var(--primary-color)]">
-                            <span dir="ltr" data-lang-block="ar">01501466616</span>
-                            <span dir="ltr" data-lang-block="en" hidden>01501466616</span>
+                                                <a href="tel:+201501466616" data-phone-link="secondary" class="block font-bold transition-colors hover:text-[var(--primary-color)]">
+                            <span dir="ltr" data-phone-display="secondary" data-lang-block="ar">01501466616</span>
+                            <span dir="ltr" data-phone-display="secondary" data-lang-block="en" hidden>01501466616</span>
                         </a>
                                             </span>
                 </li>
@@ -1244,9 +786,9 @@
                     <span>
                         <span class="block text-sm font-semibold text-[var(--text-muted)]" data-lang-block="ar">واتساب</span>
                         <span class="block text-sm font-semibold text-[var(--text-muted)]" data-lang-block="en" hidden>WhatsApp</span>
-                                                <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="block font-bold transition-colors hover:text-[var(--primary-color)]">
-                            <span dir="ltr" data-lang-block="ar">01118966616</span>
-                            <span dir="ltr" data-lang-block="en" hidden>01118966616</span>
+                                                <a href="https://wa.me/201118966616" target="_blank" rel="noopener" data-wa-link class="block font-bold transition-colors hover:text-[var(--primary-color)]">
+                            <span dir="ltr" data-phone-display="primary" data-lang-block="ar">01118966616</span>
+                            <span dir="ltr" data-phone-display="primary" data-lang-block="en" hidden>01118966616</span>
                         </a>
                                             </span>
                 </li>
@@ -1284,7 +826,7 @@
                             </ul>
         </div>
         <div class="mt-10 flex flex-col gap-3 sm:flex-row" data-reveal>
-            <a href="tel:+201118966616" class="btn btn-fire btn-lg"><i class="fa-solid fa-phone" aria-hidden="true"></i> <span data-lang-block="ar">اتصل الآن 01118966616</span><span data-lang-block="en" hidden>Call now 01118966616</span></a>
+            <a href="tel:+201118966616" class="btn btn-fire btn-lg" data-phone-link="primary"><i class="fa-solid fa-phone" aria-hidden="true"></i> <span data-lang-block="ar">اتصل الآن <span data-phone-display="primary">01118966616</span></span><span data-lang-block="en" hidden>Call now <span data-phone-display="primary">01118966616</span></span></a>
             <a href="#booking" class="btn btn-sun btn-lg"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-lang-block="ar">احجز رحلتك</span><span data-lang-block="en" hidden>Book your ride</span></a>
         </div>
     </div>
@@ -1419,7 +961,7 @@
         <div>
             <a href="" class="inline-flex items-center gap-3 min-h-[44px]">
                 <img  alt="شعار شركة الفراعنة لليموزين: أبو الهول مدمجًا مع سيارة ليموزين" data-alt-ar="شعار شركة الفراعنة لليموزين: أبو الهول مدمجًا مع سيارة ليموزين" data-alt-en="ELFRA3NA Limousine logo: a pharaoh sphinx fused with a limousine" class="brand-logo" width="48" height="48" src="https://files.cdn-files-a.com/uploads/12692592/100_6b03812f74bdd.png?ratio=1:1&format=avif" srcset="https://files.cdn-files-a.com/uploads/12692592/100_6b03812f74bdd.png?ratio=1:1&format=avif 100w, https://files.cdn-files-a.com/uploads/12692592/400_6b03812f74bdd.png?ratio=1:1&format=avif 400w, https://files.cdn-files-a.com/uploads/12692592/800_6b03812f74bdd.png?ratio=1:1&format=avif 800w, https://files.cdn-files-a.com/uploads/12692592/1200_6b03812f74bdd.png?ratio=1:1&format=avif 1200w, https://files.cdn-files-a.com/uploads/12692592/1600_6b03812f74bdd.png?ratio=1:1&format=avif 1600w, https://files.cdn-files-a.com/uploads/12692592/2000_6b03812f74bdd.png?ratio=1:1&format=avif 2000w" loading="lazy" sizes="1px" data-sizes-auto="1">
-                <span class="text-2xl font-extrabold" style="font-family: var(--font-heading);"><span data-lang-block="ar">الفراعنة ليموزين</span><span data-lang-block="en" hidden>ELFRA3NA Limousine</span></span>
+                <span class="text-2xl font-extrabold" style="font-family: var(--font-heading);"><span data-lang-block="ar" data-studio-text="brand_ar">الفراعنة ليموزين</span><span data-lang-block="en" data-studio-text="brand_en" hidden>ELFRA3NA Limousine</span></span>
             </a>
             <p class="mt-4 max-w-xs text-(--on-dark)/75"><span data-lang-block="ar">سيارات فاخرة موديلات حديثة وسائقون محترفون للنقل من أي مكان إلى أي مكان داخل القاهرة والإسكندرية، على مدار 24 ساعة.</span><span data-lang-block="en" hidden>Luxury cars of the latest models and professional chauffeurs for transfers anywhere in Cairo and Alexandria, around the clock.</span></p>
         </div>
@@ -1444,11 +986,11 @@
             <ul class="mt-4 grid gap-2">
                 <li class="flex flex-wrap items-center gap-x-2 gap-y-1">
                     <i class="fa-solid fa-phone text-[var(--primary-color)]" aria-hidden="true"></i>
-                    <a href="tel:+201118966616" class="footer-link inline-flex min-h-[32px] items-center"><span dir="ltr">01118966616</span></a>
+                    <a href="tel:+201118966616" data-phone-link="primary" class="footer-link inline-flex min-h-[32px] items-center"><span dir="ltr" data-phone-display="primary">01118966616</span></a>
                     <span aria-hidden="true">&middot;</span>
-                    <a href="tel:+201501466616" class="footer-link inline-flex min-h-[32px] items-center"><span dir="ltr">01501466616</span></a>
+                    <a href="tel:+201501466616" data-phone-link="secondary" class="footer-link inline-flex min-h-[32px] items-center"><span dir="ltr" data-phone-display="secondary">01501466616</span></a>
                 </li>
-                <li><a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="footer-link inline-flex min-h-[32px] items-center gap-2"><i class="fa-brands fa-whatsapp text-[var(--primary-color)]" aria-hidden="true"></i> <span data-lang-block="ar">واتساب</span><span data-lang-block="en" hidden>WhatsApp</span></a></li>
+                <li><a href="https://wa.me/201118966616" target="_blank" rel="noopener" data-wa-link class="footer-link inline-flex min-h-[32px] items-center gap-2"><i class="fa-brands fa-whatsapp text-[var(--primary-color)]" aria-hidden="true"></i> <span data-lang-block="ar">واتساب</span><span data-lang-block="en" hidden>WhatsApp</span></a></li>
                 <li><a href="mailto:ELFRA3NA11@gmail.com" class="footer-link inline-flex min-h-[32px] items-center gap-2"><i class="fa-solid fa-envelope text-[var(--primary-color)]" aria-hidden="true"></i> ELFRA3NA11@gmail.com</a></li>
                 <li class="inline-flex min-h-[32px] items-center gap-2 text-(--on-dark)/75"><i class="fa-solid fa-location-dot text-[var(--primary-color)]" aria-hidden="true"></i> <span data-lang-block="ar">الإسكندرية، مصر</span><span data-lang-block="en" hidden>Alexandria, Egypt</span></li>
                 <li class="inline-flex min-h-[32px] items-center gap-2 text-(--on-dark)/75"><i class="fa-solid fa-clock text-[var(--primary-color)]" aria-hidden="true"></i> <span data-lang-block="ar">متاحون 24 ساعة / 7 أيام</span><span data-lang-block="en" hidden>Available 24/7</span></li>
@@ -1460,9 +1002,9 @@
     </div>
 </footer>
 <div class="float-stack">
-    <a href="https://wa.me/201118966616" target="_blank" rel="noopener" class="float-btn float-btn--wa" aria-label="راسلنا على واتساب 01118966616"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-    <a href="tel:+201118966616" class="float-btn float-btn--call" aria-label="اتصل بنا على 01118966616"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
-    <a href="tel:+201501466616" class="float-btn float-btn--call" aria-label="اتصل بنا على 01501466616"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></a>
+    <a href="https://wa.me/201118966616" target="_blank" rel="noopener" data-wa-link class="float-btn float-btn--wa" aria-label="راسلنا على واتساب 01118966616"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+    <a href="tel:+201118966616" data-phone-link="primary" class="float-btn float-btn--call" aria-label="اتصل بنا على 01118966616"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+    <a href="tel:+201501466616" data-phone-link="secondary" class="float-btn float-btn--call" aria-label="اتصل بنا على 01501466616"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></a>
 </div>    <script src="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/js/app.js?t=css_y254_67820277&w=12692592"></script>
     <script src="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/js/booking.js?t=css_y254_67820277&w=12692592"></script>
     <script src="https://cdn-cms-s-8-4.f-static.net/manager/ai_app_builder/v3/assets/js/reviews.js?t=css_y254_67820277&w=12692592"></script>
@@ -1471,26 +1013,91 @@
 <script>var packageNUM=1;</script><script src="https://cdn-cms-s-8-4.f-static.net/manager/translation_JS/website_jsTranslations.js?l=ar&a=1&v=vc1796564707" crossorigin="anonymous"></script><script>var siteRefTxt="t3HoIVjYgktJx1tWQbnuZDdCbHpweTk4aGVBMERLUit2REhZR2c9PQ==";</script><script src="https://cdn-cms-s-8-4.f-static.net/versions/2/system_mini/js/minimize_appBuilder_scripts_v3.js?v=vc1796564707" crossorigin="anonymous"></script><script src="https://cdn-cms-s-8-4.f-static.net/versions/2/system_mini/js/minimize_appBuilderStatistics_scripts_v3.js?v=vc1796564707" crossorigin="anonymous"></script>
 <script>
 (function(){
-var URL="https://jqtpfgwfmjarighsmvvj.supabase.co",KEY="sb_publishable_wGLuGlzZZ1q88HK-C4rlGQ_XPWItP_o",P="201118966616";
+var URL="https://jqtpfgwfmjarighsmvvj.supabase.co",KEY="sb_publishable_wGLuGlzZZ1q88HK-C4rlGQ_XPWItP_o";
+var DEFAULT_PHONE="201118966616",DEFAULT_SEC="01501466616",DEFAULT_MSG="مرحباً، أود الاستفسار عن حجز سيارة من الفراعنة ليموزين";
+var activePhone=DEFAULT_PHONE,activeMsg=DEFAULT_MSG;
+
 function en(){return document.documentElement.lang==="en";}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function cleanDigits(v){return String(v||"").replace(/[^\d]/g,"")||DEFAULT_PHONE;}
+function cleanTel(v){return String(v||"").replace(/[^\d+]/g,"");}
+
+function applySettings(d){
+  if(!d||typeof d!=="object")return;
+  var p1=String(d.phone_primary||DEFAULT_PHONE).trim()||DEFAULT_PHONE;
+  var p2=String(d.phone_secondary||DEFAULT_SEC).trim()||DEFAULT_SEC;
+  activePhone=cleanDigits(d.whatsapp_number||p1);
+  activeMsg=String(d.whatsapp_message_ar||DEFAULT_MSG).trim()||DEFAULT_MSG;
+
+  document.querySelectorAll("[data-phone-display='primary']").forEach(function(el){el.textContent=p1;});
+  document.querySelectorAll("[data-phone-display='secondary']").forEach(function(el){el.textContent=p2;});
+  document.querySelectorAll("[data-phone-link='primary']").forEach(function(el){el.href="tel:"+cleanTel(p1);});
+  document.querySelectorAll("[data-phone-link='secondary']").forEach(function(el){el.href="tel:"+cleanTel(p2);});
+
+  var waBase="https://wa.me/"+activePhone+"?text="+encodeURIComponent(activeMsg);
+  document.querySelectorAll("[data-wa-link]").forEach(function(el){el.href=waBase;});
+
+  var textMap={
+    brand_ar:d.brand_ar,
+    brand_en:d.brand_en,
+    hero_title_ar:d.hero_title_ar,
+    hero_title_en:d.hero_title_en,
+    hero_subtitle_ar:d.hero_subtitle_ar,
+    hero_subtitle_en:d.hero_subtitle_en,
+    cta_button_ar:d.cta_button_ar,
+    cta_button_en:d.cta_button_en
+  };
+  Object.keys(textMap).forEach(function(k){
+    var val=textMap[k];
+    if(typeof val==="string"&&val.trim()!==""){
+      document.querySelectorAll("[data-studio-text='"+k+"']").forEach(function(el){el.textContent=val.trim();});
+    }
+  });
+
+  var c=d.colors||{};
+  var css=[];
+  if(c.primary)css.push("--primary-color:"+c.primary+" !important;");
+  if(c.accent)css.push("--secondary-color:"+c.accent+" !important;");
+  if(c.background)css.push("--background-color:"+c.background+" !important;background-color:"+c.background+" !important;");
+  if(c.surface)css.push("--surface-color:"+c.surface+" !important;");
+  if(c.text_main)css.push("--text-color:"+c.text_main+" !important;");
+  if(c.topbar_bg)css.push(".site-header,.promo-bar{background-color:"+c.topbar_bg+" !important;}");
+  var styleTag=document.getElementById("dynamicStudioOverrides");
+  if(styleTag){
+    styleTag.textContent=css.length?(":root,body{"+css.join("")+"}\n"+css.filter(function(x){return x.indexOf(".site-header")===0;}).join("\n")):"";
+  }
+}
+
 function L(a,e){var E=en();return '<span data-lang-block="ar"'+(E?" hidden":"")+">"+esc(a)+'</span><span data-lang-block="en"'+(E?"":" hidden")+">"+esc(e||a)+"</span>";}
 function spec(ic,a,e){return '<span class="car-spec"><i class="fa-solid '+ic+'" aria-hidden="true"></i> '+L(a,e)+"</span>";}
 function card(c){
   var rent=c.category==="rental",wed=c.category==="wedding";
   var specs=(c.year?spec("fa-calendar","موديل "+c.year,"Model "+c.year):"")+(c.seats?spec("fa-user-group",c.seats+" مقاعد",c.seats+" seats"):"")+(c.bags?spec("fa-suitcase",c.bags+" حقائب",c.bags+" bags"):"")+(c.automatic?spec("fa-gear","أوتوماتيك","Automatic"):"");
   var feats=(c.features||[]).map(function(f){return '<li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>'+L(f.ar,f.en)+"</span></li>";}).join("");
-  var contact=rent?'<div class="mt-3 flex items-center gap-2"><a href="tel:+'+P+'" class="icon-btn" aria-label="اتصل"><i class="fa-solid fa-phone" aria-hidden="true"></i></a><a href="https://wa.me/'+P+'" target="_blank" rel="noopener" class="icon-btn" aria-label="واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><span class="text-sm font-semibold text-[var(--text-muted)]">'+L("اتصل أو راسلنا للسعر","Call or message us for the price")+"</span></div>":"";
+  var waCar="https://wa.me/"+activePhone+"?text="+encodeURIComponent(activeMsg+" - "+String(c.name_ar||""));
+  var contact=rent?'<div class="mt-3 flex items-center gap-2"><a href="tel:+'+activePhone+'" class="icon-btn" aria-label="اتصل"><i class="fa-solid fa-phone" aria-hidden="true"></i></a><a href="'+waCar+'" target="_blank" rel="noopener" class="icon-btn" aria-label="واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><span class="text-sm font-semibold text-[var(--text-muted)]">'+L("اتصل أو راسلنا للسعر","Call or message us for the price")+"</span></div>":"";
   var tag=(c.tag_ar||wed)?'<span class="tag-pill absolute start-4 top-4">'+(wed?'<i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> ':"")+L(c.tag_ar||"زفاف",c.tag_en||"Wedding")+"</span>":"";
   var btn=rent?'<i class="fa-solid fa-key" aria-hidden="true"></i> '+L("استأجر هذه السيارة","Rent This Car"):'<i class="fa-solid fa-calendar-check" aria-hidden="true"></i> '+L("احجز هذه السيارة","Book This Car");
   return '<article class="car-card group flex h-full flex-col"><div class="relative aspect-[16/9] overflow-hidden sm:aspect-[4/3]">'+(c.image_url?'<img alt="'+esc(c.name_ar)+'" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" decoding="async" loading="lazy" src="'+esc(c.image_url)+'">':"")+tag+'<span class="avail-pill absolute end-4 top-4">'+(c.available?L("متاحة","Available"):L("غير متاحة","Unavailable"))+'</span></div><div class="flex flex-1 flex-col gap-3 p-5"><div><h3 class="text-2xl font-extrabold">'+L(c.name_ar,c.name_en)+"</h3>"+contact+'</div><div class="flex flex-wrap gap-2">'+specs+'</div><ul class="spec-list grid gap-1.5 text-sm">'+feats+'</ul><div class="mt-auto pt-4"><button type="button" class="btn btn-fire w-full cursor-pointer" data-book-car data-dyn data-car-name="'+esc(c.name_ar)+'" data-car-name-en="'+esc(c.name_en||c.name_ar)+'">'+btn+"</button></div></div></article>";
 }
+
 document.addEventListener("click",function(e){var b=e.target.closest("[data-dyn]");if(!b)return;var n=en()?b.getAttribute("data-car-name-en"):b.getAttribute("data-car-name");["bookingCar","confirmCar"].forEach(function(i){var x=document.getElementById(i);if(x)x.value=n;});var t=document.getElementById("booking");if(t)t.scrollIntoView({behavior:"smooth"});});
-fetch(URL+"/rest/v1/cars?select=*&order=sort.asc,created_at.asc",{headers:{apikey:KEY}}).then(function(r){return r.ok?r.json():Promise.reject();}).then(function(rows){
-  if(!rows.length)return;
-  ["fleet","rental","wedding"].forEach(function(cat){var g=document.querySelector("#"+cat+" div.mt-14.grid");if(g)g.innerHTML=rows.filter(function(c){return c.category===cat;}).map(card).join("");});
-}).catch(function(){});
+
+var hdrs={apikey:KEY};
+fetch(URL+"/rest/v1/site_settings?id=eq.main&select=data",{headers:hdrs})
+  .then(function(r){return r.ok?r.json():[];})
+  .then(function(rows){if(rows&&rows[0]&&rows[0].data)applySettings(rows[0].data);})
+  .catch(function(){});
+
+fetch(URL+"/rest/v1/cars?select=*&order=sort.asc,created_at.asc",{headers:hdrs})
+  .then(function(r){return r.ok?r.json():Promise.reject();})
+  .then(function(rows){
+    if(!rows.length)return;
+    ["fleet","rental","wedding"].forEach(function(cat){var g=document.querySelector("#"+cat+" div.mt-14.grid");if(g)g.innerHTML=rows.filter(function(c){return c.category===cat;}).map(card).join("");});
+  })
+  .catch(function(){});
 })();
 </script>
 </body>
 </html>
+
