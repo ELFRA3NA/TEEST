@@ -1,133 +1,836 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>لوحة التحكم — الفراعنة ليموزين</title>
-<style>
-:root{--bg:#121212;--card:#1d1d1d;--line:#333;--tx:#f3f3f3;--mut:#9a9a9a;--gold:#f5c842;--red:#e5484d;--ok:#3ecf8e}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,Arial,sans-serif}
-button,input,select,textarea{font:inherit;color:inherit}
-.wrap{max-width:1000px;margin:auto;padding:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-input,select,textarea{width:100%;background:#111;border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:4px}
-label{display:block;font-size:14px;color:var(--mut);margin-top:10px}
-.btn{background:var(--gold);color:#111;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer}
-.btn.sec{background:#2a2a2a;color:var(--tx)}.btn.red{background:var(--red);color:#fff}.btn.sm{padding:6px 10px;font-size:13px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tabs .btn{opacity:.6}.tabs .btn.on{opacity:1}
-.row{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;background:var(--card)}
-.row img{width:96px;height:68px;object-fit:cover;border-radius:8px;background:#000;flex:none}
-.row .info{flex:1;min-width:0}.row .nm{font-weight:700}.row .mt{color:var(--mut);font-size:13px}
-.pill{font-size:12px;padding:2px 8px;border-radius:99px;background:#2a2a2a}.pill.on{background:#12351f;color:var(--ok)}
-.acts{display:flex;gap:6px;flex-wrap:wrap}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#modal{position:fixed;inset:0;background:#000b;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:16px;z-index:9}
-#modal .card{width:100%;max-width:640px}
-.ck{display:flex;align-items:center;gap:8px;margin-top:12px;color:var(--tx)}.ck input{width:auto;margin:0}
-#msg{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#222;border:1px solid var(--line);padding:10px 16px;border-radius:10px;display:none;z-index:99}
-@media(max-width:560px){.row{flex-wrap:wrap}.grid2,.grid3{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة تحكم الفراعنة | SITE123 Studio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: #121826;
+      --card: #182032;
+      --line: rgba(255, 255, 255, 0.09);
+      --gold: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --ok: #10b981;
+      --err: #ef4444;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 22px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand-badge {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: 0.18s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover { border-color: rgba(212, 175, 55, 0.5); }
+    .btn-gold {
+      background: var(--gold);
+      color: #0b0f19;
+      border-color: var(--gold);
+    }
+    .btn-gold:hover { filter: brightness(1.06); }
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.14);
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .login-box {
+      max-width: 420px;
+      margin: 70px auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .login-box h2 { font-size: 1.25rem; }
+    .login-box p { color: var(--muted); font-size: 0.9rem; }
+
+    .app-shell {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      min-height: calc(100vh - 61px);
+    }
+
+    @media (max-width: 860px) {
+      .app-shell { grid-template-columns: 1fr; }
+      .sidebar { flex-direction: row !important; overflow-x: auto; border-left: 0 !important; border-bottom: 1px solid var(--line); }
+    }
+
+    .sidebar {
+      background: var(--panel);
+      border-left: 1px solid var(--line);
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .tab-btn {
+      width: 100%;
+      text-align: right;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid transparent;
+      padding: 11px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.94rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover { background: var(--card); color: var(--text); }
+    .tab-btn.active {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border-color: rgba(212, 175, 55, 0.35);
+    }
+
+    .main {
+      padding: 22px;
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+
+    .section-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .field { display: grid; gap: 6px; }
+    .field label { font-size: 0.86rem; color: var(--muted); }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus { border-color: var(--gold); }
+    textarea { min-height: 82px; resize: vertical; }
+
+    .color-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    input[type="color"] {
+      width: 42px;
+      height: 36px;
+      padding: 2px;
+      border-radius: 8px;
+      cursor: pointer;
+      background: transparent;
+    }
+
+    .cars-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .car-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .car-item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #0d121d;
+    }
+
+    .car-meta { font-size: 0.84rem; color: var(--muted); }
+    .car-price { color: var(--gold); font-weight: 700; font-size: 0.92rem; }
+    .row-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      z-index: 50;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .toast.ok { border-color: rgba(16, 185, 129, 0.5); color: #6ee7b7; }
+    .toast.err { border-color: rgba(239, 68, 68, 0.5); color: #fca5a5; }
+    .hidden { display: none !important; }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <section id="login" class="card" style="max-width:380px;margin:12vh auto 0;display:none">
-    <h2 style="margin-top:0">تسجيل الدخول</h2>
-    <label>الإيميل<input id="em" type="email" autocomplete="username" dir="ltr"></label>
-    <label>الباسورد<input id="pw" type="password" autocomplete="current-password" dir="ltr"></label>
-    <button class="btn" style="width:100%;margin-top:14px" id="goLogin">دخول</button>
+  <header class="topbar">
+    <div class="brand">
+      <span>الفراعنة ليموزين</span>
+      <span class="brand-badge">SITE123 Style Editor</span>
+    </div>
+    <div class="top-actions">
+      <span id="userEmailLabel" class="car-meta"></span>
+      <a href="./index.html" target="_blank" class="btn">معاينة الموقع</a>
+      <button id="logoutBtn" class="btn btn-danger hidden">تسجيل خروج</button>
+    </div>
+  </header>
+
+  <section id="loginView" class="login-box">
+    <h2>تسجيل الدخول للوحة التحكم</h2>
+    <p>ادخل بحساب الإدارة المعتمد (<code>mo7akytoo2@gmail.com</code>).</p>
+    <div class="field">
+      <label>البريد الإلكتروني</label>
+      <input id="loginEmail" type="email" value="mo7akytoo2@gmail.com" />
+    </div>
+    <div class="field">
+      <label>كلمة المرور</label>
+      <input id="loginPassword" type="password" placeholder="••••••••" />
+    </div>
+    <button id="loginBtn" class="btn btn-gold">دخول إلى الاستوديو</button>
   </section>
 
-  <section id="app" style="display:none">
-    <div class="top"><h2 style="margin:0">لوحة التحكم — الفراعنة ليموزين</h2>
-      <div class="acts"><button class="btn" id="add">+ إضافة عربية</button><a class="btn sec" href="index.html" target="_blank" style="text-decoration:none">فتح الموقع</a><button class="btn sec" id="out">خروج</button></div></div>
-    <div class="tabs" id="tabs"></div>
-    <div id="list"></div>
-  </section>
-</div>
+  <div id="studioView" class="app-shell hidden">
+    <aside class="sidebar">
+      <button class="tab-btn active" data-tab="tab-cars">العربيات والأسعار</button>
+      <button class="tab-btn" data-tab="tab-contact">الأرقام والواتساب</button>
+      <button class="tab-btn" data-tab="tab-colors">ألوان الموقع</button>
+      <button class="tab-btn" data-tab="tab-texts">النصوص والكتابة</button>
+    </aside>
 
-<div id="modal"><div class="card">
-  <h3 id="mt" style="margin-top:0"></h3>
-  <label>القسم<select id="f_cat"><option value="fleet">الأسطول</option><option value="rental">إيجار سيارات</option><option value="wedding">سيارات الزفاف</option></select></label>
-  <div class="grid2"><label>الاسم بالعربي<input id="f_na"></label><label>الاسم بالإنجليزي<input id="f_ne" dir="ltr"></label></div>
-  <div class="grid3"><label>الموديل (سنة)<input id="f_yr" type="number"></label><label>عدد المقاعد<input id="f_se" type="number"></label><label>عدد الحقائب<input id="f_ba" type="number"></label></div>
-  <div class="grid2"><label>التصنيف بالعربي (فاخرة، SUV، سيدان...)<input id="f_ta"></label><label>التصنيف بالإنجليزي<input id="f_te" dir="ltr"></label></div>
-  <label>المميزات — كل ميزة في سطر: <b>عربي | English</b><textarea id="f_ft" rows="5"></textarea></label>
-  <label>الصورة (ارفع صورة)<input id="f_file" type="file" accept="image/*"></label>
-  <label>أو رابط الصورة<input id="f_img" dir="ltr"></label>
-  <div class="grid2"><label>السعر (خاص بيك، مش بيظهر على الموقع)<input id="f_pr"></label><label>الترتيب (رقم أصغر يظهر الأول)<input id="f_so" type="number" value="0"></label></div>
-  <label class="ck"><input id="f_au" type="checkbox"> أوتوماتيك</label>
-  <label class="ck"><input id="f_av" type="checkbox" checked> متاحة</label>
-  <div class="acts" style="margin-top:16px"><button class="btn" id="save">حفظ</button><button class="btn sec" id="cancel">إلغاء</button></div>
-</div></div>
-<div id="msg"></div>
+    <main class="main">
+      <!-- تبويب العربيات والأسعار -->
+      <section id="tab-cars" class="section-card">
+        <div class="section-head">
+          <div>
+            <h3>إدارة العربيات والأسعار</h3>
+            <p class="car-meta">إضافة، تعديل، ترتيب، إتاحة، وتحديد السعر الخاص بك.</p>
+          </div>
+          <button id="resetCarFormBtn" class="btn">+ عربية جديدة</button>
+        </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
-<script>
-var URL_="https://jqtpfgwfmjarighsmvvj.supabase.co",KEY="sb_publishable_wGLuGlzZZ1q88HK-C4rlGQ_XPWItP_o";
-var sb=supabase.createClient(URL_,KEY),cars=[],flt="all",editId=null;
-var CATS={fleet:"الأسطول",rental:"إيجار سيارات",wedding:"سيارات الزفاف"};
-var $=function(i){return document.getElementById(i);};
-function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function say(t){var m=$("msg");m.textContent=t;m.style.display="block";clearTimeout(say.t);say.t=setTimeout(function(){m.style.display="none";},3500);}
-function price(c){var p=c.car_prices;if(Array.isArray(p))p=p[0];return p&&p.price?p.price:"";}
+        <form id="carForm" class="grid-3">
+          <input type="hidden" id="carId" />
+          <div class="field">
+            <label>القسم</label>
+            <select id="carCategory" required>
+              <option value="fleet">الأسطول (fleet)</option>
+              <option value="rental">تأجير (rental)</option>
+              <option value="wedding">زفاف (wedding)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>الاسم بالعربي</label>
+            <input id="carNameAr" type="text" required />
+          </div>
+          <div class="field">
+            <label>الاسم بالإنجليزي</label>
+            <input id="carNameEn" type="text" />
+          </div>
+          <div class="field">
+            <label>الموديل / السنة</label>
+            <input id="carYear" type="number" value="2026" />
+          </div>
+          <div class="field">
+            <label>عدد المقاعد</label>
+            <input id="carSeats" type="number" value="5" />
+          </div>
+          <div class="field">
+            <label>عدد الشنط</label>
+            <input id="carBags" type="number" value="4" />
+          </div>
+          <div class="field">
+            <label>الترتيب (Sort)</label>
+            <input id="carSort" type="number" value="1" />
+          </div>
+          <div class="field">
+            <label>الشارة بالعربي (Tag AR)</label>
+            <input id="carTagAr" type="text" placeholder="فاخرة / VIP" />
+          </div>
+          <div class="field">
+            <label>الشارة بالإنجليزي (Tag EN)</label>
+            <input id="carTagEn" type="text" placeholder="Luxury / VIP" />
+          </div>
+          <div class="field">
+            <label>السعر الخاص (لك أنت فقط)</label>
+            <input id="carPrice" type="text" placeholder="مثال: 2500 ج.م / يوم" />
+          </div>
+          <div class="field">
+            <label>رابط الصورة أو رفع ملف</label>
+            <input id="carImageUrl" type="text" placeholder="https://..." />
+          </div>
+          <div class="field">
+            <label>رفع صورة من الجهاز</label>
+            <input id="carImageFile" type="file" accept="image/*" />
+          </div>
+          <div class="field">
+            <label>ناقل الحركة</label>
+            <select id="carAutomatic">
+              <option value="false">يدوي / عادي</option>
+              <option value="true">أوتوماتيك</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>حالة الظهور في الموقع</label>
+            <select id="carAvailable">
+              <option value="true">متاحة للظهور</option>
+              <option value="false">مخفية مؤقتاً</option>
+            </select>
+          </div>
+          <div class="field" style="grid-column: 1 / -1;">
+            <label>المميزات (كل ميزة في سطر بصيغة: عربي | إنجليزي)</label>
+            <textarea id="carFeatures" placeholder="مقاعد جلد مريحة | Comfortable leather seats&#10;تكييف قوي | Strong A/C"></textarea>
+          </div>
+          <div class="row-actions" style="grid-column: 1 / -1;">
+            <button type="submit" class="btn btn-gold">حفظ العربية</button>
+          </div>
+        </form>
 
-async function boot(){var s=(await sb.auth.getSession()).data.session;show(!!s);if(s)load();}
-function show(on){$("login").style.display=on?"none":"block";$("app").style.display=on?"block":"none";}
-$("goLogin").onclick=async function(){
-  var r=await sb.auth.signInWithPassword({email:$("em").value.trim(),password:$("pw").value});
-  if(r.error)return say("الإيميل أو الباسورد غلط");show(true);load();};
-$("pw").onkeydown=function(e){if(e.key==="Enter")$("goLogin").click();};
-$("out").onclick=async function(){await sb.auth.signOut();show(false);};
+        <div class="section-head">
+          <h4>العربيات الحالية (<span id="carsCount">0</span>)</h4>
+          <select id="filterCategory" style="max-width: 200px;">
+            <option value="all">كل الأقسام</option>
+            <option value="fleet">الأسطول</option>
+            <option value="rental">تأجير</option>
+            <option value="wedding">زفاف</option>
+          </select>
+        </div>
 
-async function load(){
-  var r=await sb.from("cars").select("*, car_prices(price)").order("sort").order("created_at");
-  if(r.error)return say("تعذّر تحميل العربيات: "+r.error.message);
-  cars=r.data;draw();}
-function draw(){
-  $("tabs").innerHTML=[["all","الكل"],["fleet","الأسطول"],["rental","إيجار"],["wedding","زفاف"]].map(function(t){
-    var n=t[0]==="all"?cars.length:cars.filter(function(c){return c.category===t[0];}).length;
-    return '<button class="btn sm'+(flt===t[0]?" on":"")+'" data-f="'+t[0]+'">'+t[1]+" ("+n+")</button>";}).join("");
-  $("tabs").querySelectorAll("button").forEach(function(b){b.onclick=function(){flt=b.dataset.f;draw();};});
-  var l=cars.filter(function(c){return flt==="all"||c.category===flt;});
-  $("list").innerHTML=l.length?l.map(function(c){return '<div class="row"><img src="'+esc(c.image_url)+'" alt=""><div class="info"><div class="nm">'+esc(c.name_ar)+'</div><div class="mt">'+CATS[c.category]+" · "+(c.year||"")+" · "+(c.seats||"-")+' مقاعد'+(price(c)?" · السعر: "+esc(price(c)):"")+'</div><span class="pill'+(c.available?" on":"")+'">'+(c.available?"متاحة":"غير متاحة")+'</span></div><div class="acts"><button class="btn sm sec" data-a="tg" data-id="'+c.id+'">'+(c.available?"إخفاء":"إتاحة")+'</button><button class="btn sm" data-a="ed" data-id="'+c.id+'">تعديل</button><button class="btn sm red" data-a="rm" data-id="'+c.id+'">مسح</button></div></div>';}).join(""):'<div class="card">مفيش عربيات هنا.</div>';
-  $("list").querySelectorAll("button[data-a]").forEach(function(b){b.onclick=function(){act(b.dataset.a,b.dataset.id);};});}
-async function act(a,id){
-  var c=cars.find(function(x){return x.id===id;});
-  if(a==="ed")return open_(c);
-  if(a==="tg"){var r=await sb.from("cars").update({available:!c.available}).eq("id",id);if(r.error)return say(r.error.message);load();}
-  if(a==="rm"&&confirm("تمسح «"+c.name_ar+"» نهائياً؟")){var d=await sb.from("cars").delete().eq("id",id);if(d.error)return say(d.error.message);say("اتمسحت");load();}}
+        <div id="carsList" class="cars-list"></div>
+      </section>
 
-function open_(c){
-  editId=c?c.id:null;$("mt").textContent=c?"تعديل عربية":"إضافة عربية";c=c||{category:flt==="all"?"fleet":flt,features:[],available:true,sort:cars.length+1};
-  $("f_cat").value=c.category;$("f_na").value=c.name_ar||"";$("f_ne").value=c.name_en||"";$("f_yr").value=c.year||"";$("f_se").value=c.seats||"";$("f_ba").value=c.bags||"";
-  $("f_ta").value=c.tag_ar||"";$("f_te").value=c.tag_en||"";$("f_img").value=c.image_url||"";$("f_file").value="";$("f_pr").value=c.id?price(c):"";$("f_so").value=c.sort||0;
-  $("f_au").checked=!!c.automatic;$("f_av").checked=c.available!==false;
-  $("f_ft").value=(c.features||[]).map(function(f){return f.ar+(f.en&&f.en!==f.ar?" | "+f.en:"");}).join("\n");
-  $("modal").style.display="flex";}
-$("add").onclick=function(){open_(null);};$("cancel").onclick=function(){$("modal").style.display="none";};
-var num=function(i){var v=$(i).value;return v===""?null:Number(v);};
-$("save").onclick=async function(){
-  var btn=$("save");btn.disabled=true;btn.textContent="جاري الحفظ...";
-  try{
-    if(!$("f_na").value.trim())throw new Error("اكتب اسم العربية");
-    var img=$("f_img").value.trim(),f=$("f_file").files[0];
-    if(f){var ext=(f.name.split(".").pop()||"jpg").toLowerCase(),path=Date.now()+"-"+Math.random().toString(36).slice(2,8)+"."+ext;
-      var up=await sb.storage.from("car-images").upload(path,f,{contentType:f.type});if(up.error)throw up.error;
-      img=sb.storage.from("car-images").getPublicUrl(path).data.publicUrl;}
-    var feats=$("f_ft").value.split("\n").map(function(s){return s.trim();}).filter(Boolean).map(function(s){var p=s.split("|");var a=p[0].trim();return{ar:a,en:(p[1]||a).trim()};});
-    var row={category:$("f_cat").value,name_ar:$("f_na").value.trim(),name_en:$("f_ne").value.trim()||$("f_na").value.trim(),year:num("f_yr"),seats:num("f_se"),bags:num("f_ba"),
-      automatic:$("f_au").checked,tag_ar:$("f_ta").value.trim(),tag_en:$("f_te").value.trim()||$("f_ta").value.trim(),features:feats,image_url:img,available:$("f_av").checked,sort:num("f_so")||0};
-    var r=editId?await sb.from("cars").update(row).eq("id",editId).select().single():await sb.from("cars").insert(row).select().single();
-    if(r.error)throw r.error;
-    var pr=$("f_pr").value.trim();
-    var q=pr?await sb.from("car_prices").upsert({car_id:r.data.id,price:pr}):await sb.from("car_prices").delete().eq("car_id",r.data.id);
-    if(q.error)throw q.error;
-    $("modal").style.display="none";say("اتحفظت ✓");load();
-  }catch(e){say("خطأ: "+(e.message||e));}
-  btn.disabled=false;btn.textContent="حفظ";};
-boot();
-</script>
+      <!-- تبويب الأرقام والواتساب -->
+      <section id="tab-contact" class="section-card hidden">
+        <div class="section-head">
+          <div>
+            <h3>أرقام الهواتف والواتساب</h3>
+            <p class="car-meta">أي تعديل هنا يتحدث في أزرار الاتصال والواتساب داخل الموقع.</p>
+          </div>
+          <button class="btn btn-gold save-settings-btn">حفظ الإعدادات</button>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label>رقم الهاتف الأساسي</label>
+            <input id="phone_primary" type="text" />
+          </div>
+          <div class="field">
+            <label>رقم الهاتف الثانوي</label>
+            <input id="phone_secondary" type="text" />
+          </div>
+          <div class="field">
+            <label>رقم الواتساب (بالكود الدولي بدون + مثال: 201118966616)</label>
+            <input id="whatsapp_number" type="text" />
+          </div>
+          <div class="field">
+            <label>رسالة الواتساب التلقائية</label>
+            <input id="whatsapp_message_ar" type="text" />
+          </div>
+        </div>
+      </section>
+
+      <!-- تبويب الألوان -->
+      <section id="tab-colors" class="section-card hidden">
+        <div class="section-head">
+          <div>
+            <h3>ألوان الموقع (Theme Colors)</h3>
+            <p class="car-meta">اختر الألوان كأنك في محرر SITE123 وطبّقها فوراً.</p>
+          </div>
+          <button class="btn btn-gold save-settings-btn">حفظ الألوان</button>
+        </div>
+        <div class="grid-3">
+          <div class="field">
+            <label>اللون الأساسي (Primary)</label>
+            <div class="color-row">
+              <input id="color_primary" type="color" />
+              <input id="color_primary_hex" type="text" />
+            </div>
+          </div>
+          <div class="field">
+            <label>لون التمييز / الذهبي (Accent)</label>
+            <div class="color-row">
+              <input id="color_accent" type="color" />
+              <input id="color_accent_hex" type="text" />
+            </div>
+          </div>
+          <div class="field">
+            <label>لون الخلفية العام (Background)</label>
+            <div class="color-row">
+              <input id="color_background" type="color" />
+              <input id="color_background_hex" type="text" />
+            </div>
+          </div>
+          <div class="field">
+            <label>لون الكروت والأسطح (Surface)</label>
+            <div class="color-row">
+              <input id="color_surface" type="color" />
+              <input id="color_surface_hex" type="text" />
+            </div>
+          </div>
+          <div class="field">
+            <label>لون النص الأساسي (Text Main)</label>
+            <div class="color-row">
+              <input id="color_text_main" type="color" />
+              <input id="color_text_main_hex" type="text" />
+            </div>
+          </div>
+          <div class="field">
+            <label>لون الشريط العلوي (Topbar BG)</label>
+            <div class="color-row">
+              <input id="color_topbar_bg" type="color" />
+              <input id="color_topbar_bg_hex" type="text" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- تبويب النصوص والكتابة -->
+      <section id="tab-texts" class="section-card hidden">
+        <div class="section-head">
+          <div>
+            <h3>النصوص والكتابة في الموقع</h3>
+            <p class="car-meta">عدّل العناوين الرئيسية والرسائل أو أضف نصوص مخصصة.</p>
+          </div>
+          <button class="btn btn-gold save-settings-btn">حفظ النصوص</button>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label>اسم البراند (عربي)</label>
+            <input id="brand_ar" type="text" />
+          </div>
+          <div class="field">
+            <label>اسم البراند (إنجليزي)</label>
+            <input id="brand_en" type="text" />
+          </div>
+          <div class="field">
+            <label>العنوان الرئيسي (عربي)</label>
+            <input id="hero_title_ar" type="text" />
+          </div>
+          <div class="field">
+            <label>العنوان الرئيسي (إنجليزي)</label>
+            <input id="hero_title_en" type="text" />
+          </div>
+          <div class="field">
+            <label>الوصف التعريفي (عربي)</label>
+            <textarea id="hero_subtitle_ar"></textarea>
+          </div>
+          <div class="field">
+            <label>الوصف التعريفي (إنجليزي)</label>
+            <textarea id="hero_subtitle_en"></textarea>
+          </div>
+          <div class="field">
+            <label>نص زر الحجز (عربي)</label>
+            <input id="cta_button_ar" type="text" />
+          </div>
+          <div class="field">
+            <label>نص زر الحجز (إنجليزي)</label>
+            <input id="cta_button_en" type="text" />
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const SUPABASE_URL = "https://jqtpfgwfmjarighsmvvj.supabase.co";
+    const SUPABASE_ANON_KEY = "sb_publishable_wGLuGlzZZ1q88HK-C4rlGQ_XPWItP_o";
+    const ADMIN_EMAIL = "mo7akytoo2@gmail.com";
+
+    const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    let allCars = [];
+    let priceMap = {};
+    let currentSettings = {};
+
+    const toastEl = document.getElementById("toast");
+    function notify(msg, type = "ok") {
+      toastEl.textContent = msg;
+      toastEl.className = `toast ${type}`;
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toastEl.classList.add("hidden"), 3400);
+    }
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.querySelectorAll("main > section").forEach((s) => s.classList.add("hidden"));
+        document.getElementById(btn.dataset.tab).classList.remove("hidden");
+      });
+    });
+
+    const colorKeys = ["primary", "accent", "background", "surface", "text_main", "topbar_bg"];
+    colorKeys.forEach((key) => {
+      const picker = document.getElementById(`color_${key}`);
+      const hex = document.getElementById(`color_${key}_hex`);
+      picker.addEventListener("input", () => { hex.value = picker.value; });
+      hex.addEventListener("input", () => {
+        if (/^#[0-9a-fA-F]{6}$/.test(hex.value.trim())) picker.value = hex.value.trim();
+      });
+    });
+
+    document.getElementById("loginBtn").addEventListener("click", async () => {
+      const email = document.getElementById("loginEmail").value.trim();
+      const password = document.getElementById("loginPassword").value;
+      const { error } = await sb.auth.signInWithPassword({ email, password });
+      if (error) return notify("فشل الدخول: " + error.message, "err");
+      notify("تم تسجيل الدخول بنجاح");
+    });
+
+    document.getElementById("logoutBtn").addEventListener("click", async () => {
+      await sb.auth.signOut();
+      notify("تم تسجيل الخروج");
+    });
+
+    sb.auth.onAuthStateChange(async (_event, session) => {
+      const user = session?.user;
+      const isAuthorized = user && (user.email || "").toLowerCase() === ADMIN_EMAIL;
+
+      document.getElementById("loginView").classList.toggle("hidden", Boolean(isAuthorized));
+      document.getElementById("studioView").classList.toggle("hidden", !isAuthorized);
+      document.getElementById("logoutBtn").classList.toggle("hidden", !isAuthorized);
+      document.getElementById("userEmailLabel").textContent = isAuthorized ? user.email : "";
+
+      if (isAuthorized) {
+        await Promise.all([loadCars(), loadSettings()]);
+      }
+    });
+
+    async function loadCars() {
+      const [{ data: cars, error: cErr }, { data: prices, error: pErr }] = await Promise.all([
+        sb.from("cars").select("*").order("sort", { ascending: true }).order("created_at", { ascending: false }),
+        sb.from("car_prices").select("car_id, price")
+      ]);
+
+      if (cErr) return notify("خطأ تحميل العربيات: " + cErr.message, "err");
+      priceMap = {};
+      if (!pErr && Array.isArray(prices)) {
+        prices.forEach((p) => { priceMap[p.car_id] = p.price || ""; });
+      }
+      allCars = cars || [];
+      renderCars();
+    }
+
+    function parseFeaturesText(raw) {
+      return (raw || "")
+        .split("\n")
+        .map((line) => line.trim())
+        .filter(Boolean)
+        .map((line) => {
+          const [ar, en] = line.split("|").map((s) => (s || "").trim());
+          return { ar: ar || en, en: en || ar };
+        });
+    }
+
+    function featuresToText(arr) {
+      if (!Array.isArray(arr)) return "";
+      return arr.map((f) => `${f.ar || ""} | ${f.en || ""}`).join("\n");
+    }
+
+    function renderCars() {
+      const filter = document.getElementById("filterCategory").value;
+      const list = filter === "all" ? allCars : allCars.filter((c) => c.category === filter);
+      document.getElementById("carsCount").textContent = list.length;
+
+      const container = document.getElementById("carsList");
+      container.innerHTML = list.map((car) => {
+        const price = priceMap[car.id] || "غير محدد";
+        return `
+          <div class="car-item">
+            <img src="${car.image_url || ""}" alt="${car.name_ar || ""}" />
+            <div>
+              <strong>${car.name_ar || ""}</strong>
+              <div class="car-meta">القسم: ${car.category} | السنة: ${car.year || "-"} | الترتيب: ${car.sort}</div>
+              <div class="car-meta">الحالة: ${car.available ? "متاحة" : "مخفية"}</div>
+              <div class="car-price">السعر الخاص: ${price}</div>
+            </div>
+            <div class="row-actions">
+              <button class="btn" onclick="editCar('${car.id}')">تعديل</button>
+              <button class="btn" onclick="toggleCarAvailable('${car.id}', ${!car.available})">${car.available ? "إخفاء" : "إظهار"}</button>
+              <button class="btn btn-danger" onclick="deleteCar('${car.id}')">حذف</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("filterCategory").addEventListener("change", renderCars);
+
+    function resetCarForm() {
+      document.getElementById("carId").value = "";
+      document.getElementById("carForm").reset();
+      document.getElementById("carYear").value = "2026";
+      document.getElementById("carSeats").value = "5";
+      document.getElementById("carBags").value = "4";
+      document.getElementById("carSort").value = "1";
+    }
+    document.getElementById("resetCarFormBtn").addEventListener("click", resetCarForm);
+
+    window.editCar = function (id) {
+      const car = allCars.find((c) => c.id === id);
+      if (!car) return;
+      document.getElementById("carId").value = car.id;
+      document.getElementById("carCategory").value = car.category || "fleet";
+      document.getElementById("carNameAr").value = car.name_ar || "";
+      document.getElementById("carNameEn").value = car.name_en || "";
+      document.getElementById("carYear").value = car.year || 2026;
+      document.getElementById("carSeats").value = car.seats || 4;
+      document.getElementById("carBags").value = car.bags || 3;
+      document.getElementById("carSort").value = car.sort ?? 0;
+      document.getElementById("carTagAr").value = car.tag_ar || "";
+      document.getElementById("carTagEn").value = car.tag_en || "";
+      document.getElementById("carPrice").value = priceMap[car.id] || "";
+      document.getElementById("carImageUrl").value = car.image_url || "";
+      document.getElementById("carAutomatic").value = String(Boolean(car.automatic));
+      document.getElementById("carAvailable").value = String(Boolean(car.available));
+      document.getElementById("carFeatures").value = featuresToText(car.features);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    window.toggleCarAvailable = async function (id, nextState) {
+      const { error } = await sb.from("cars").update({ available: nextState }).eq("id", id);
+      if (error) return notify("تعذر تحديث الحالة: " + error.message, "err");
+      notify("تم تحديث حالة العربية");
+      await loadCars();
+    };
+
+    window.deleteCar = async function (id) {
+      if (!confirm("هل أنت متأكد من حذف هذه العربية؟")) return;
+      const { error } = await sb.from("cars").delete().eq("id", id);
+      if (error) return notify("تعذر الحذف: " + error.message, "err");
+      notify("تم حذف العربية");
+      await loadCars();
+    };
+
+    async function uploadCarImageIfNeeded(file) {
+      if (!file) return null;
+      const ext = file.name.split(".").pop() || "jpg";
+      const filePath = `car-${Date.now()}.${ext}`;
+      const { error } = await sb.storage.from("car-images").upload(filePath, file, { upsert: true });
+      if (error) throw new Error("فشل رفع الصورة: " + error.message);
+      const { data } = sb.storage.from("car-images").getPublicUrl(filePath);
+      return data.publicUrl;
+    }
+
+    document.getElementById("carForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      try {
+        const fileInput = document.getElementById("carImageFile");
+        const uploadedUrl = fileInput.files[0] ? await uploadCarImageIfNeeded(fileInput.files[0]) : null;
+        const imageUrl = uploadedUrl || document.getElementById("carImageUrl").value.trim() || null;
+
+        const payload = {
+          category: document.getElementById("carCategory").value,
+          name_ar: document.getElementById("carNameAr").value.trim(),
+          name_en: document.getElementById("carNameEn").value.trim() || null,
+          year: Number(document.getElementById("carYear").value) || null,
+          seats: Number(document.getElementById("carSeats").value) || null,
+          bags: Number(document.getElementById("carBags").value) || null,
+          sort: Number(document.getElementById("carSort").value) || 0,
+          tag_ar: document.getElementById("carTagAr").value.trim() || null,
+          tag_en: document.getElementById("carTagEn").value.trim() || null,
+          image_url: imageUrl,
+          automatic: document.getElementById("carAutomatic").value === "true",
+          available: document.getElementById("carAvailable").value === "true",
+          features: parseFeaturesText(document.getElementById("carFeatures").value)
+        };
+
+        const existingId = document.getElementById("carId").value;
+        let carId = existingId;
+
+        if (existingId) {
+          const { error } = await sb.from("cars").update(payload).eq("id", existingId);
+          if (error) throw new Error(error.message);
+        } else {
+          const { data, error } = await sb.from("cars").insert(payload).select("id").single();
+          if (error) throw new Error(error.message);
+          carId = data.id;
+        }
+
+        const priceVal = document.getElementById("carPrice").value.trim();
+        const { error: priceErr } = await sb
+          .from("car_prices")
+          .upsert({ car_id: carId, price: priceVal }, { onConflict: "car_id" });
+        if (priceErr) throw new Error("تم حفظ العربية لكن تعذر حفظ السعر: " + priceErr.message);
+
+        notify("تم حفظ بيانات العربية بنجاح");
+        resetCarForm();
+        await loadCars();
+      } catch (err) {
+        notify(err.message, "err");
+      }
+    });
+
+    async function loadSettings() {
+      const { data, error } = await sb.from("site_settings").select("data").eq("id", "main").maybeSingle();
+      if (error) return notify("خطأ تحميل الإعدادات: " + error.message, "err");
+      currentSettings = data?.data || {};
+      fillSettingsForm(currentSettings);
+    }
+
+    function fillSettingsForm(d) {
+      ["phone_primary", "phone_secondary", "whatsapp_number", "whatsapp_message_ar",
+       "brand_ar", "brand_en", "hero_title_ar", "hero_title_en",
+       "hero_subtitle_ar", "hero_subtitle_en", "cta_button_ar", "cta_button_en"].forEach((key) => {
+        const el = document.getElementById(key);
+        if (el) el.value = d[key] || "";
+      });
+
+      const colors = d.colors || {};
+      const defaults = {
+        primary: "#111827",
+        accent: "#d4af37",
+        background: "#0b0f19",
+        surface: "#161d2f",
+        text_main: "#ffffff",
+        topbar_bg: "#f59e0b"
+      };
+      colorKeys.forEach((key) => {
+        const val = colors[key] || defaults[key];
+        document.getElementById(`color_${key}`).value = val;
+        document.getElementById(`color_${key}_hex`).value = val;
+      });
+    }
+
+    async function saveSettings() {
+      const colors = {};
+      colorKeys.forEach((key) => {
+        const hex = document.getElementById(`color_${key}_hex`).value.trim();
+        colors[key] = /^#[0-9a-fA-F]{6}$/.test(hex) ? hex : document.getElementById(`color_${key}`).value;
+      });
+
+      const updatedData = {
+        ...currentSettings,
+        phone_primary: document.getElementById("phone_primary").value.trim(),
+        phone_secondary: document.getElementById("phone_secondary").value.trim(),
+        whatsapp_number: document.getElementById("whatsapp_number").value.trim(),
+        whatsapp_message_ar: document.getElementById("whatsapp_message_ar").value.trim(),
+        brand_ar: document.getElementById("brand_ar").value.trim(),
+        brand_en: document.getElementById("brand_en").value.trim(),
+        hero_title_ar: document.getElementById("hero_title_ar").value.trim(),
+        hero_title_en: document.getElementById("hero_title_en").value.trim(),
+        hero_subtitle_ar: document.getElementById("hero_subtitle_ar").value.trim(),
+        hero_subtitle_en: document.getElementById("hero_subtitle_en").value.trim(),
+        cta_button_ar: document.getElementById("cta_button_ar").value.trim(),
+        cta_button_en: document.getElementById("cta_button_en").value.trim(),
+        colors
+      };
+
+      const { error } = await sb
+        .from("site_settings")
+        .upsert({ id: "main", data: updatedData, updated_at: new Date().toISOString() }, { onConflict: "id" });
+
+      if (error) return notify("تعذر حفظ الإعدادات: " + error.message, "err");
+      currentSettings = updatedData;
+      notify("تم حفظ ونشر التعديلات في قاعدة البيانات");
+    }
+
+    document.querySelectorAll(".save-settings-btn").forEach((btn) => {
+      btn.addEventListener("click", saveSettings);
+    });
+  </script>
 </body>
 </html>
